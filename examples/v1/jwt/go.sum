@@ -7,8 +7,8 @@ github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 h1:5RVFMOWjMyRy8cARdy79nAmgYw3h
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1/go.mod h1:ZXNYxsqcloTdSy/rNShjYzMhyjf0LaoftYK0p+A3h40=
 github.com/gelmium/graceful-shutdown v0.0.11 h1:jZCnI6PU9chqWiO1v58Y7dRWz1i06a86uOuAGn/B5Fo=
 github.com/gelmium/graceful-shutdown v0.0.11/go.mod h1:Mrje9A4VYcCOkbiF5KZ4o5gCd2OH3fGkwGIzWvDnMsI=
-github.com/go-monolith/mono v0.2.28 h1:QvBmiTvn2fZI+9BMRm4lRvJqJs9eL8YgDwX56pTaJHU=
-github.com/go-monolith/mono v0.2.28/go.mod h1:hdbNFbJjzwqkvoOxLaGzfFlMdqcG1jAxmxI1cwWHaDg=
+github.com/go-monolith/mono v0.2.29 h1:ygTQUm383cN/ZkcQN3Ne80CH1lGi5P4k/6UVUi9lBzU=
+github.com/go-monolith/mono v0.2.29/go.mod h1:hdbNFbJjzwqkvoOxLaGzfFlMdqcG1jAxmxI1cwWHaDg=
 github.com/goccy/go-json v0.10.6 h1:p8HrPJzOakx/mn/bQtjgNjdTcN+/S6FcG2CTtQOrHVU=
 github.com/goccy/go-json v0.10.6/go.mod h1:oq7eo15ShAhp70Anwd5lgX2pLfOS3QCiwU/PULtXL6M=
 github.com/gofiber/fiber/v2 v2.52.16 h1:lBemN7sjeTPwEdK/9AIAQ3YpYpzEZefiWI/vQT/6dFU=

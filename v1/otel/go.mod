@@ -3,7 +3,7 @@ module github.com/go-monolith/contrib/v1/otel
 go 1.26.0
 
 require (
-	github.com/go-monolith/mono v0.2.28
+	github.com/go-monolith/mono v0.2.29
 	go.opentelemetry.io/contrib/bridges/otelslog v0.21.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/log v1.47.0

@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/go-monolith/contrib/v1/otel v0.0.0
-	github.com/go-monolith/mono v0.2.28
+	github.com/go-monolith/mono v0.2.29
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/exporters/stdout/stdoutlog v0.23.0
 	go.opentelemetry.io/otel/exporters/stdout/stdoutmetric v1.47.0

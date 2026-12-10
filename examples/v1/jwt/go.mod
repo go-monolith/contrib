@@ -9,7 +9,7 @@ require (
 	github.com/go-monolith/contrib/v1/jwt v0.0.0-00010101000000-000000000000
 	github.com/go-monolith/mono v0.2.29
 	github.com/gofiber/fiber/v2 v2.52.16
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
 	github.com/stretchr/testify v1.12.1
 )

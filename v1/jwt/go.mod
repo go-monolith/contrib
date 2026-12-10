@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/go-monolith/mono v0.2.29
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/lestrrat-go/jwx/v2 v2.1.7
 )
 
